@@ -7,6 +7,7 @@ public class DiscountCalculator {
         return price * (1 - discountRate);
     }
 
+    // Сокрытие логики и отделение расчёта скидки от основного метода.
     private double resolveDiscountRate(boolean isLoyalCustomer,
                                        boolean isFirstPurchase, boolean hasCoupon) {
         if (isLoyalCustomer) {
